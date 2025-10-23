@@ -227,22 +227,25 @@ class SensorMapper:
             # WH90 outdoor sensor array (similar to WH69/WS90, uses hex IDs in common_list)
             keys.extend([
                 "0x02",  # Temperature
-                "0x03",  # Temperature (alternate)
+                "0x03",  # Dew point
                 "0x07",  # Humidity
                 "0x0B",  # Wind speed
-                "0x0C",  # Wind speed (alternate)
+                "0x0C",  # Gust Speed
                 "0x19",  # Wind gust
                 "0x0A",  # Wind direction
-                "0x6D",  # Wind direction (alternate)
-                "0x15",  # Solar radiation
+                "0x6D",  # 10Min.Avg Wind Direction
+                "0x15",  # Solar Irradiance
                 "0x17",  # UV index
                 "0x0D",  # Rain event
                 "0x0E",  # Rain rate
-                "0x7C",  # Rain daily
-                "0x10",  # Rain weekly
-                "0x11",  # Rain monthly
-                "0x12",  # Rain yearly
-                "0x13",  # Rain total
+                "0x0F",  # Rain hour
+                "0x7C",  # Rain 24h
+                "0x10",  # Rain Day
+                "0x11",  # Rain week
+                "0x12",  # Rain month
+                "0x13",  # Rain month
+                "0x14",  # Rain total
+                "5", #VPD??
                 "wh90batt",  # Battery level
             ])
         elif sensor_type.lower() in ("wh77", "weather_station_wh77") or "multi-sensor station" in sensor_type.lower():
